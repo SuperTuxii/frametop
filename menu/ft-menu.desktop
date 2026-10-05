@@ -6,7 +6,7 @@ Comment=Frametop's settings, screens, profiles, help, recorders, and Update Fram
 Exec=@REPO@/menu/ft-menu
 # Steam's list and Plasma leave the entry out when it's gone (an older version installed over this one).
 TryExec=@REPO@/menu/ft-menu
-Icon=preferences-system
+Icon=/usr/share/icons/breeze-dark/apps/32/preferences-system.svg
 Categories=Settings;
 Keywords=frametop;menu;settings;update;upgrade;steamvr;
 Actions=update;
